@@ -1,1 +1,1 @@
-# -.ver2
+Complete PWA skeleton
